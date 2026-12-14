@@ -2,7 +2,7 @@
 
 - **MSHV:** 2A202603910
 - **Họ và tên:** Vũ Văn Trường
-- **Lớp (L3/L4):** (cần cập nhật)
+- **Lớp (L3/L4):** L3
 
 ## 1. Dự đoán
 
